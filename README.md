@@ -10,3 +10,5 @@ A simple tool for estimating monthly loan payments.
 
 ## Purpose
 To help users estimate loan repayments.
+## Usage
+Provide loan details to get an estimated repayment amount.
