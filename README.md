@@ -14,3 +14,6 @@ To help users estimate loan repayments.
 Provide loan details to get an estimated repayment amount.
 ## Project Goals
 Support better understanding of estimated loan payments.
+## Key Benefits
+- Simple repayment estimates
+- Better loan planning
