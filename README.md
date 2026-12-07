@@ -17,3 +17,5 @@ Support better understanding of estimated loan payments.
 ## Key Benefits
 - Simple repayment estimates
 - Better loan planning
+## Future Improvements
+- Add total interest estimates.
