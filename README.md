@@ -19,3 +19,5 @@ Support better understanding of estimated loan payments.
 - Better loan planning
 ## Future Improvements
 - Add total interest estimates.
+## Usage Tips
+Consider additional fees when reviewing loan estimates.
