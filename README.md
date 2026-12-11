@@ -21,3 +21,5 @@ Support better understanding of estimated loan payments.
 - Add total interest estimates.
 ## Usage Tips
 Consider additional fees when reviewing loan estimates.
+## Maintenance Notes
+Check loan estimates for zero-interest scenarios.
